@@ -11,8 +11,8 @@ Windows 多轨音乐工作站。简谱写旋律，直接出声。
 
 ## 在线试用
 
-- **网页版（国内可访问）**：https://twistune.github.io/twistune/
-- 备用线路：https://twistune.pages.dev/
+- 网页版：https://twistune.github.io/twistune/
+- 备用线路：https://twistune.pages.dev/（海外）
 
 手机端：请横屏使用；iOS 需先点一下屏幕才允许出声。
 
