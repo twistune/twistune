@@ -1,6 +1,6 @@
-# 捻音 Twistune · 发布包
+# 捻音 Twistune
 
-本仓库只放 Windows 发布版本，**不含源码**。
+Windows 多轨音乐工作站。简谱写旋律，直接出声。
 
 ## 下载
 
@@ -9,19 +9,24 @@
 
 安装程序 SHA-256：4ec68ccce32e6ab8c26dd636c73e7d64e8cba0bbb8b4f8c810d2621e5a474552
 
+## 在线试用
+
+- **网页版（国内可访问）**：https://twistune.github.io/twistune/
+- 备用线路：https://twistune.pages.dev/
+
+手机端：请横屏使用；iOS 需先点一下屏幕才允许出声。
+
 ## 安装
 
 双击安装程序 → 装到当前用户目录（不需要管理员权限）→ 桌面与开始菜单出现「捻音」→ 系统「应用和功能」里可正常卸载。
 
 未签名，首次运行如遇「未知发布者」，点「更多信息 → 仍要运行」。
 
-## 在线试用（海外线路）
+## 文档
 
-- 网页版：https://twistune.pages.dev/
-- 隐私政策：https://twistune.pages.dev/download/privacy.html
-- 用户协议：https://twistune.pages.dev/download/terms.html
-
-以上三页托管在海外，国内访问可能需要代理。
+- 隐私政策：https://twistune.github.io/twistune/download/privacy.html
+- 用户协议：https://twistune.github.io/twistune/download/terms.html
+- 第三方许可：https://twistune.github.io/twistune/download/third-party.html
 
 ## 反馈
 
