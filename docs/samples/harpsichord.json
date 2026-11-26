@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "instrument": "harpsichord",
+  "source": "VCSL (Versilian Community Sample Library) — CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VCSL",
+  "fetchedAt": "2026-11-23",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "harpsichord/C1.wav",
+      "rootPitch": 24,
+      "note": "C1"
+    },
+    {
+      "file": "harpsichord/E1.wav",
+      "rootPitch": 28,
+      "note": "E1"
+    },
+    {
+      "file": "harpsichord/A1.wav",
+      "rootPitch": 33,
+      "note": "A1"
+    },
+    {
+      "file": "harpsichord/D2.wav",
+      "rootPitch": 38,
+      "note": "D2"
+    },
+    {
+      "file": "harpsichord/G2.wav",
+      "rootPitch": 43,
+      "note": "G2"
+    },
+    {
+      "file": "harpsichord/C3.wav",
+      "rootPitch": 48,
+      "note": "C3"
+    },
+    {
+      "file": "harpsichord/F3.wav",
+      "rootPitch": 53,
+      "note": "F3"
+    },
+    {
+      "file": "harpsichord/B3.wav",
+      "rootPitch": 59,
+      "note": "B3"
+    },
+    {
+      "file": "harpsichord/E4.wav",
+      "rootPitch": 64,
+      "note": "E4"
+    },
+    {
+      "file": "harpsichord/A4.wav",
+      "rootPitch": 69,
+      "note": "A4"
+    }
+  ]
+}

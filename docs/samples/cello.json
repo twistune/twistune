@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "instrument": "cello",
+  "source": "VSCO 2 CE（Cello Section susvib）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-23",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "cello/D2.wav",
+      "rootPitch": 38,
+      "note": "D2"
+    },
+    {
+      "file": "cello/F2.wav",
+      "rootPitch": 41,
+      "note": "F2"
+    },
+    {
+      "file": "cello/A2.wav",
+      "rootPitch": 45,
+      "note": "A2"
+    },
+    {
+      "file": "cello/C3.wav",
+      "rootPitch": 48,
+      "note": "C3"
+    },
+    {
+      "file": "cello/E3.wav",
+      "rootPitch": 52,
+      "note": "E3"
+    },
+    {
+      "file": "cello/G3.wav",
+      "rootPitch": 55,
+      "note": "G3"
+    },
+    {
+      "file": "cello/B3.wav",
+      "rootPitch": 59,
+      "note": "B3"
+    },
+    {
+      "file": "cello/D4.wav",
+      "rootPitch": 62,
+      "note": "D4"
+    },
+    {
+      "file": "cello/F4.wav",
+      "rootPitch": 65,
+      "note": "F4"
+    }
+  ]
+}

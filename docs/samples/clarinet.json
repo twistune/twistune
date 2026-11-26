@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "instrument": "clarinet",
+  "source": "VSCO 2 CE（Clarinet susLong）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-24",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "clarinet/D2.wav",
+      "rootPitch": 38,
+      "note": "D2"
+    },
+    {
+      "file": "clarinet/F2.wav",
+      "rootPitch": 41,
+      "note": "F2"
+    },
+    {
+      "file": "clarinet/A#2.wav",
+      "rootPitch": 46,
+      "note": "A#2"
+    },
+    {
+      "file": "clarinet/D3.wav",
+      "rootPitch": 50,
+      "note": "D3"
+    },
+    {
+      "file": "clarinet/F3.wav",
+      "rootPitch": 53,
+      "note": "F3"
+    },
+    {
+      "file": "clarinet/A#3.wav",
+      "rootPitch": 58,
+      "note": "A#3"
+    },
+    {
+      "file": "clarinet/D4.wav",
+      "rootPitch": 62,
+      "note": "D4"
+    },
+    {
+      "file": "clarinet/F4.wav",
+      "rootPitch": 65,
+      "note": "F4"
+    },
+    {
+      "file": "clarinet/A#4.wav",
+      "rootPitch": 70,
+      "note": "A#4"
+    }
+  ]
+}

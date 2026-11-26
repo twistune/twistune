@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "instrument": "trumpet",
+  "source": "VSCO 2 CE（Trumpet sus）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-23",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "trumpet/F2.wav",
+      "rootPitch": 41,
+      "note": "F2"
+    },
+    {
+      "file": "trumpet/C3.wav",
+      "rootPitch": 48,
+      "note": "C3"
+    },
+    {
+      "file": "trumpet/G3.wav",
+      "rootPitch": 55,
+      "note": "G3"
+    },
+    {
+      "file": "trumpet/D4.wav",
+      "rootPitch": 62,
+      "note": "D4"
+    },
+    {
+      "file": "trumpet/A4.wav",
+      "rootPitch": 69,
+      "note": "A4"
+    },
+    {
+      "file": "trumpet/C5.wav",
+      "rootPitch": 72,
+      "note": "C5"
+    }
+  ]
+}

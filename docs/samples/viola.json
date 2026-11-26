@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "instrument": "viola",
+  "source": "VSCO 2 CE（Viola Ensemble susvib）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-25",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "viola/C2.wav",
+      "rootPitch": 36,
+      "note": "C2"
+    },
+    {
+      "file": "viola/D2.wav",
+      "rootPitch": 38,
+      "note": "D2"
+    },
+    {
+      "file": "viola/E2.wav",
+      "rootPitch": 40,
+      "note": "E2"
+    },
+    {
+      "file": "viola/G2.wav",
+      "rootPitch": 43,
+      "note": "G2"
+    },
+    {
+      "file": "viola/B2.wav",
+      "rootPitch": 47,
+      "note": "B2"
+    },
+    {
+      "file": "viola/D3.wav",
+      "rootPitch": 50,
+      "note": "D3"
+    },
+    {
+      "file": "viola/F3.wav",
+      "rootPitch": 53,
+      "note": "F3"
+    },
+    {
+      "file": "viola/A3.wav",
+      "rootPitch": 57,
+      "note": "A3"
+    },
+    {
+      "file": "viola/C4.wav",
+      "rootPitch": 60,
+      "note": "C4"
+    },
+    {
+      "file": "viola/E4.wav",
+      "rootPitch": 64,
+      "note": "E4"
+    },
+    {
+      "file": "viola/G4.wav",
+      "rootPitch": 67,
+      "note": "G4"
+    },
+    {
+      "file": "viola/B4.wav",
+      "rootPitch": 71,
+      "note": "B4"
+    },
+    {
+      "file": "viola/D5.wav",
+      "rootPitch": 74,
+      "note": "D5"
+    }
+  ]
+}

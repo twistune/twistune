@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "instrument": "organ",
+  "source": "VCSL · Pipe Organ（Rode，Loud 手键盘）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VCSL",
+  "fetchedAt": "2026-11-23",
+  "sampleRate": 32000,
+  "gain": 0.9,
+  "samples": [
+    {
+      "file": "organ/A1.wav",
+      "rootPitch": 33,
+      "note": "A1"
+    },
+    {
+      "file": "organ/D#2.wav",
+      "rootPitch": 39,
+      "note": "D#2"
+    },
+    {
+      "file": "organ/A2.wav",
+      "rootPitch": 45,
+      "note": "A2"
+    },
+    {
+      "file": "organ/D#3.wav",
+      "rootPitch": 51,
+      "note": "D#3"
+    },
+    {
+      "file": "organ/A3.wav",
+      "rootPitch": 57,
+      "note": "A3"
+    },
+    {
+      "file": "organ/D#4.wav",
+      "rootPitch": 63,
+      "note": "D#4"
+    },
+    {
+      "file": "organ/A4.wav",
+      "rootPitch": 69,
+      "note": "A4"
+    },
+    {
+      "file": "organ/D#5.wav",
+      "rootPitch": 75,
+      "note": "D#5"
+    }
+  ]
+}

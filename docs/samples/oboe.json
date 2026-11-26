@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "instrument": "oboe",
+  "source": "VSCO 2 CE（Oboe Vib）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-24",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "oboe/D3.wav",
+      "rootPitch": 50,
+      "note": "D3"
+    },
+    {
+      "file": "oboe/F3.wav",
+      "rootPitch": 53,
+      "note": "F3"
+    },
+    {
+      "file": "oboe/A#3.wav",
+      "rootPitch": 58,
+      "note": "A#3"
+    },
+    {
+      "file": "oboe/D4.wav",
+      "rootPitch": 62,
+      "note": "D4"
+    },
+    {
+      "file": "oboe/F4.wav",
+      "rootPitch": 65,
+      "note": "F4"
+    },
+    {
+      "file": "oboe/A#4.wav",
+      "rootPitch": 70,
+      "note": "A#4"
+    },
+    {
+      "file": "oboe/D5.wav",
+      "rootPitch": 74,
+      "note": "D5"
+    }
+  ]
+}

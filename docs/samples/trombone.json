@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "instrument": "trombone",
+  "source": "VSCO 2 CE（OldTrombone Sustain）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-25",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "trombone/C2.wav",
+      "rootPitch": 36,
+      "note": "C2"
+    },
+    {
+      "file": "trombone/D2.wav",
+      "rootPitch": 38,
+      "note": "D2"
+    },
+    {
+      "file": "trombone/F2.wav",
+      "rootPitch": 41,
+      "note": "F2"
+    },
+    {
+      "file": "trombone/G2.wav",
+      "rootPitch": 43,
+      "note": "G2"
+    },
+    {
+      "file": "trombone/A2.wav",
+      "rootPitch": 45,
+      "note": "A2"
+    },
+    {
+      "file": "trombone/C3.wav",
+      "rootPitch": 48,
+      "note": "C3"
+    },
+    {
+      "file": "trombone/D3.wav",
+      "rootPitch": 50,
+      "note": "D3"
+    },
+    {
+      "file": "trombone/F3.wav",
+      "rootPitch": 53,
+      "note": "F3"
+    }
+  ]
+}

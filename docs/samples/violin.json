@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "instrument": "violin",
+  "source": "VSCO 2 CE (Versilian Studios Chamber Orchestra) — CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-23",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "violin/G3.wav",
+      "rootPitch": 55,
+      "note": "G3"
+    },
+    {
+      "file": "violin/C4.wav",
+      "rootPitch": 60,
+      "note": "C4"
+    },
+    {
+      "file": "violin/E4.wav",
+      "rootPitch": 64,
+      "note": "E4"
+    },
+    {
+      "file": "violin/A4.wav",
+      "rootPitch": 69,
+      "note": "A4"
+    },
+    {
+      "file": "violin/C5.wav",
+      "rootPitch": 72,
+      "note": "C5"
+    },
+    {
+      "file": "violin/E5.wav",
+      "rootPitch": 76,
+      "note": "E5"
+    },
+    {
+      "file": "violin/A5.wav",
+      "rootPitch": 81,
+      "note": "A5"
+    },
+    {
+      "file": "violin/C6.wav",
+      "rootPitch": 84,
+      "note": "C6"
+    }
+  ]
+}

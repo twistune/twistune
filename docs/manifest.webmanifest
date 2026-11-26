@@ -1,0 +1,13 @@
+{
+  "name": "捻音 1.4.4 · Twistune",
+  "short_name": "Twistune",
+  "description": "17 种中西乐器、自由编写音符的多轨音乐工作站",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

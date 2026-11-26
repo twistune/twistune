@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "instrument": "flute",
+  "source": "VSCO 2 CE（Flute expvib）— CC0-1.0",
+  "sourceUrl": "https://github.com/sgossner/VSCO-2-CE",
+  "fetchedAt": "2026-11-23",
+  "sampleRate": 32000,
+  "gain": 1,
+  "samples": [
+    {
+      "file": "flute/C3.wav",
+      "rootPitch": 48,
+      "note": "C3"
+    },
+    {
+      "file": "flute/E3.wav",
+      "rootPitch": 52,
+      "note": "E3"
+    },
+    {
+      "file": "flute/A3.wav",
+      "rootPitch": 57,
+      "note": "A3"
+    },
+    {
+      "file": "flute/E4.wav",
+      "rootPitch": 64,
+      "note": "E4"
+    },
+    {
+      "file": "flute/A4.wav",
+      "rootPitch": 69,
+      "note": "A4"
+    },
+    {
+      "file": "flute/E5.wav",
+      "rootPitch": 76,
+      "note": "E5"
+    },
+    {
+      "file": "flute/A5.wav",
+      "rootPitch": 81,
+      "note": "A5"
+    },
+    {
+      "file": "flute/C6.wav",
+      "rootPitch": 84,
+      "note": "C6"
+    }
+  ]
+}

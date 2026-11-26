@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>第三方许可 · 捻音 Twistune</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f6f7f9; color: #1f2937;
+    font: 15px/1.75 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; }
+  .top { border-bottom: 1px solid #e5e7eb; background: #fff; }
+  .top-in { max-width: 780px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; gap: 12px; }
+  .top a { color: #2563eb; text-decoration: none; font-size: 14px; }
+  .top b { font-size: 16px; }
+  main { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  h1 + p { color: #6b7280; margin-top: 0; }
+  h2 { font-size: 18px; margin: 30px 0 8px; padding-top: 4px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p, li { color: #374151; }
+  ul { padding-left: 22px; }
+  code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; font-weight: 600; }
+  strong { color: #111827; }
+  footer { max-width: 780px; margin: 0 auto; padding: 0 20px 40px; color: #9ca3af; font-size: 13px; }
+  footer a { color: #6b7280; }
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <b>捻音 Twistune</b>
+  <a href="./">← 返回下载页</a>
+</div></div>
+<main>
+<h1>第三方组件与许可</h1>
+<p>捻音（Twistune）分发时包含下列第三方组件。本页说明来源、版本与许可要求。</p>
+<h2>1. FFmpeg（音频解码）</h2>
+<table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>组件</td><td>FFmpeg（<code>ffmpeg.exe</code>，随安装包放在 <code>resources/ffmpeg/</code>）</td></tr><tr><td>版本</td><td>N-92722-gf22fcd4483（构建于 2018 年，Windows x64）</td></tr><tr><td>用途</td><td>仅用于<strong>解码</strong>用户导入的音频为 PCM（<code>-f f32le -ac 2 -ar 48000</code>），不参与编码与导出</td></tr><tr><td>许可</td><td><strong>GPL v3</strong>（该构建启用了 <code>--enable-gpl --enable-version3</code>）</td></tr><tr><td>与我们程序的关系</td><td>以<strong>独立可执行文件 + 子进程</strong>方式调用，未做任何链接或修改；捻音自身代码不是 FFmpeg 的衍生作品</td></tr><tr><td>源代码</td><td>FFmpeg 官方源码：https://ffmpeg.org/download.html （版本标签 <code>n4.1-dev</code>，commit <code>f22fcd4483</code>）</td></tr><tr><td>许可全文</td><td>安装包内 <code>resources/ffmpeg/LICENSE-FFMPEG.txt</code>；官网 https://ffmpeg.org/legal.html</td></tr></tbody></table>
+<p><strong>合规说明</strong>：我们分发的是未经修改的 FFmpeg 官方构建二进制，未改动源码，故按其 GPL v3 条款原样再分发，并在此提供对应源代码的获取方式。若你收到本软件，可依 GPL v3 就 FFmpeg 部分要求源码，我们指向上述官方地址。</p>
+<p><strong>已知改进计划</strong>：目前的构建开了 <code>--enable-gpl</code>，对只用得上音频解码的我们来说并无必要。后续版本将换用 <strong>LGPL 构建</strong>（不启用 <code>--enable-gpl</code>），可进一步降低许可耦合。</p>
+<h2>2. 乐器采样（CC0）</h2>
+<p>采样来自以下 CC0 1.0 公共领域贡献项目，可自由商用、无需署名（我们仍在 <code>docs/素材台账.md</code> 中逐条记录来源以示尊重）：</p>
+<table><thead><tr><th>项目</th><th>地址</th><th>用于</th></tr></thead><tbody><tr><td>VCSL（Versilian Community Sample Library）</td><td>https://github.com/sgossner/VCSL</td><td>钢琴、大键琴、竖琴、管风琴</td></tr><tr><td>VSCO 2 Community Edition</td><td>https://github.com/sgossner/VSCO-2-CE</td><td>小提琴、大提琴、长笛、小号</td></tr><tr><td>Karoryfer Emilyguitar</td><td>https://github.com/sfzinstruments/karoryfer.emilyguitar</td><td>吉他</td></tr></tbody></table>
+<p>采样在打包前统一转换为 32 kHz / 单声道 / 16 bit WAV，裁剪至 2.2 秒并做淡入淡出与峰值归一（−1 dB）。转换脚本见 <code>scripts/fetch-cc0.mjs</code>。</p>
+<h2>3. 运行时依赖</h2>
+<table><thead><tr><th>组件</th><th>许可</th><th>说明</th></tr></thead><tbody><tr><td>Electron</td><td>MIT</td><td>桌面运行时</td></tr><tr><td>React / React DOM</td><td>MIT</td><td>界面</td></tr><tr><td>Vite</td><td>MIT</td><td>构建工具，不随产物分发</td></tr><tr><td>lamejs（MP3 导出，如启用）</td><td>LGPL-3.0</td><td>纯 JS 编码器，作为源码引入</td></tr></tbody></table>
+<h2>4. 我们自己的代码</h2>
+<p>捻音的应用代码为自有版权，不因上述组件的许可而改变其授权状态。FFmpeg 以独立进程方式使用，不构成衍生作品。</p>
+<p>---</p>
+<p>如对本页内容有疑问（例如需要 FFmpeg 源码的具体快照），请联系：3285403507@qq.com</p>
+</main>
+<footer>
+  <a href="./privacy.html">隐私政策</a> · <a href="./terms.html">用户协议</a> · <a href="./third-party.html">第三方许可</a> · <a href="../">在线试用</a>
+</footer>
+</body>
+</html>
