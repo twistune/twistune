@@ -4,10 +4,10 @@ Windows 多轨音乐工作站。简谱写旋律，直接出声。
 
 ## 下载（国内直连，可用）
 
-- **安装程序（102 MB，双击就装）**：https://twistune-1542452755.cos.ap-guangzhou.myqcloud.com/%E6%8D%BB%E9%9F%B3-1.4.5-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F.exe
-- 免安装 zip（138.6 MB）：见 [Releases](https://github.com/twistune/twistune/releases)
+- **安装程序（89 MB，双击就装）**：https://twistune-1542452755.cos.ap-guangzhou.myqcloud.com/%E6%8D%BB%E9%9F%B3-1.4.6-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F.exe
+- 免安装 zip（129.6 MB）：见 [Releases](https://github.com/twistune/twistune/releases)
 
-安装程序 SHA-256：`4ec68ccce32e6ab8c26dd636c73e7d64e8cba0bbb8b4f8c810d2621e5a474552`
+安装程序 SHA-256：`8c53b07fefc165cc48e2c5d2d66b7a804ba95eabf3f4c7271edbdd9cd8bd4143`
 
 ## 在线试用
 
