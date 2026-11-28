@@ -91,8 +91,8 @@
       导入一段录音能识别成简谱，导出音频、分轨和 MIDI。不联网、不要账号、不收集数据。
     </p>
     <div class="cta">
-      <a class="btn primary" id="dl" href="https://twistune-1542452755.cos.ap-guangzhou.myqcloud.com/%E6%8D%BB%E9%9F%B3-1.4.5-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F.exe">下载 Windows 版（102 MB，国内直链，双击就装）</a>
-      <a class="btn ghost" id="dlzip" href="https://github.com/twistune/twistune/releases/download/v1.4.5/twistune-1.4.5-win64-portable.zip">免安装 zip（138.6 MB，GitHub）</a>
+      <a class="btn primary" id="dl" href="https://twistune-1542452755.cos.ap-guangzhou.myqcloud.com/%E6%8D%BB%E9%9F%B3-1.4.6-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F.exe">下载 Windows 版（89 MB，国内直链，双击就装）</a>
+      <a class="btn ghost" id="dlzip" href="https://twistune-1542452755.cos.ap-guangzhou.myqcloud.com/%E6%8D%BB%E9%9F%B3-1.4.6-%E5%85%8D%E5%AE%89%E8%A3%85%E7%89%88.zip">免安装 zip（129.6 MB，国内直链）</a>
       <a class="btn ghost" href="./terms.html">能不能商用？</a>
     </div>
     <p class="hint" id="dlhint">安装程序双击装好，桌面自动出现「捻音」；未签名，首次运行需点「更多信息 → 仍要运行」。</p>
@@ -141,7 +141,7 @@
     <table class="spec">
       <tr><th>系统</th><td>Windows 10 / 11（64 位）；网页版支持 Chrome、Edge、Safari 新版，手机可用。</td></tr>
       <tr><th>安装方式</th><td>下载安装程序，双击装好（装到当前用户目录，不需要管理员权限），桌面和开始菜单出现「捻音」，控制面板可正常卸载。不想装也可选免安装 zip，解压双击 <code>捻音.exe</code>。</td></tr>
-      <tr><th>体积</th><td>安装程序约 102 MB；免安装 zip 约 138.6 MB（都含解码 MP3/M4A/FLAC 用的 ffmpeg）。</td></tr>
+      <tr><th>体积</th><td>安装程序约 89 MB；免安装 zip 约 129.6 MB（都含解码 MP3/M4A/FLAC 用的 ffmpeg）。</td></tr>
       <tr><th>要联网吗</th><td>不要。桌面版全程离线；网页版只在打开页面时加载文件。</td></tr>
       <tr><th>数据存哪</th><td>存在本机浏览器存储里。工程建议随手导出 JSON 备份。</td></tr>
       <tr><th>收费吗</th><td>不收费，没有内购。用它做的音乐你可以拿去商用。</td></tr>
@@ -154,18 +154,18 @@
     <div class="note">
       当前版本<b>没有购买代码签名证书</b>，Windows 认不出发布者，会提示"Windows 已保护你的电脑"。
       点<b>「更多信息」→「仍要运行」</b>即可。不放心就先在浏览器里试用，功能是一样的。
-      校验是否完整（安装程序）：<code>certutil -hashfile twistune-1.4.5-win64-setup.exe SHA256</code>，应得<br /><code style="word-break:break-all">4ec68ccce32e6ab8c26dd636c73e7d64e8cba0bbb8b4f8c810d2621e5a474552</code><br />
-      免安装 zip 的校验值：<code style="word-break:break-all">2744e2d0cd150c30b20476c30064b859668329a1b4e058c026cc9fa54eccb1fa</code>
+      校验是否完整（安装程序）：<code>certutil -hashfile 捻音-1.4.6-安装程序.exe SHA256</code>，应得<br /><code style="word-break:break-all">8c53b07fefc165cc48e2c5d2d66b7a804ba95eabf3f4c7271edbdd9cd8bd4143</code><br />
+      免安装 zip 的校验值：<code style="word-break:break-all">7fd8d5f3777f42d3ecb61e85b535a143556ef519548efaa07b81f4674bbed174</code>
     </div>
   </section>
 
   <footer>
-    <div>捻音 Twistune · 版本 1.4.5 · 2026-11-26</div>
+    <div>捻音 Twistune · 版本 1.4.6 · 2026-11-28</div>
     <div style="margin-top:8px">
       <a href="./privacy.html">隐私政策</a> ·
       <a href="./terms.html">用户协议</a> · <a href="third-party.html">第三方许可</a> ·
       <a href="../">在线试用</a> ·
-      <a href="https://github.com/twistune/twistune/releases/tag/v1.4.5" target="_blank" rel="noopener">发布记录</a>
+      <a href="https://github.com/twistune/twistune/releases/tag/v1.4.6" target="_blank" rel="noopener">发布记录</a>
     </div>
     <div style="margin-top:8px">音色说明：多数音色为程序实时合成（部分按真实录音调制），少量来自 CC0 公有领域采样，持续优化中。</div>
   </footer>
