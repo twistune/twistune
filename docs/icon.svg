@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
-  <rect width="192" height="192" rx="40" fill="#4f46e5"/>
-  <g fill="#fff">
-    <rect x="36" y="96" width="16" height="60" rx="6"/>
-    <rect x="60" y="68" width="16" height="88" rx="6"/>
-    <rect x="84" y="44" width="16" height="112" rx="6"/>
-    <rect x="108" y="76" width="16" height="80" rx="6"/>
-    <rect x="132" y="56" width="16" height="100" rx="6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="捻音 Twistune">
+  <title>捻音 Twistune</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#635BF5"/>
+      <stop offset="1" stop-color="#30299E"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <g fill="#ffffff">
+    <rect x="148" y="262" width="48" height="150" rx="24"/>
+    <rect x="218" y="180" width="48" height="232" rx="24"/>
+    <rect x="288" y="112" width="48" height="300" rx="24"/>
+    <rect x="358" y="162" width="48" height="250" rx="24"/>
+    <rect x="428" y="222" width="48" height="190" rx="24"/>
   </g>
-  <circle cx="44" cy="72" r="14" fill="#fbbf24"/>
-  <rect x="50" y="72" width="6" height="34" fill="#fbbf24"/>
+  <g fill="#FBBF24">
+    <ellipse cx="88" cy="330" rx="38" ry="29" transform="rotate(-18 88 330)"/>
+    <rect x="116" y="140" width="16" height="182" rx="8"/>
+    <path d="M135.2 129.5 Q202.4 155.5 215.5 219.6 L212.5 220.4 Q193.6 164.5 128.8 150.5 Z"/>
+  </g>
 </svg>

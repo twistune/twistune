@@ -1,13 +1,16 @@
 {
-  "name": "捻音 1.4.4 · Twistune",
-  "short_name": "Twistune",
+  "name": "捻音 1.4.6 · Twistune",
+  "short_name": "捻音",
   "description": "17 种中西乐器、自由编写音符的多轨音乐工作站",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f5f6fa",
   "theme_color": "#4f46e5",
   "icons": [
-    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
